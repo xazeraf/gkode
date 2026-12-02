@@ -1,0 +1,7 @@
+*.exe
+*.blockmap
+*.zip
+SHA256SUMS.txt
+node_modules/
+dist/
+release/
